@@ -24,16 +24,16 @@
 
 ## Section 2.3.1 - A micropost microtour
 1 - Create a new micropost, then use your browser’s HTML inspector to determine the CSS id for the text “Micropost was successfully created.” What happens when you refresh your browser?  
->  A:
+>  A: a \<p\> tag have a id="notice" | The \<p\> tag still exists, but is omit in view page.
 
 2 - Try to create a micropost with empty content and no user id.  
->  A:
+>  A: The micropost was created. In the view, just options "show", "edit" and "destroy" are visible.
 
 3 - Try to create a micropost with over 140 characters of content (say, the first paragraph from the Wikipedia article on Ruby).
->  A:
+>  A: The micropost was created normally.
 
 4 - Destroy the microposts from the previous exercises.  
->  A:
+>  A: All microposts were destroyed.
 
 ## Section 2.3.2 - Putting the _micro_ in microposts.
 1 - Try to create a micropost with the same long content used in a previous exercise (Section 2.3.1.1). How has the behavior changed?  
