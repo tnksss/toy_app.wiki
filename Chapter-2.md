@@ -1,7 +1,7 @@
 # Chapter 2: A toy app
 ## Section 2.2.1 - A user tour
 1 - Create a new user, then use your browser’s HTML inspector to determine the CSS id for the text “User was successfully created.” What happens when you refresh your browser?  
->  A: a <p> tag have a id="notice" | The <p> tag still exists, but is omit in view page.
+>  A: a \<p\> tag have a id="notice" | The \<p\> tag still exists, but is omit in view page.
 
 2 - What happens if you try to create a user with a name but no email address?  
 >  A: A new user is created without email anyway.  
@@ -10,7 +10,7 @@
 >  A: A new user is created with a invalid email anyway.  
 
 4 - Destroy each of the users created in the previous exercises. Does Rails display a message by default when a user is destroyed?  
->  A: In the same <p> tag with id="notice" "The user was successfully destroyed"
+>  A: In the same \<p\> tag with id="notice" "The user was successfully destroyed"
 
 ## Section 2.2.2 - MVC in action
 1 - By referring to Figure 2.11, write out the analogous steps for visiting the URL /users/1/edit.  
