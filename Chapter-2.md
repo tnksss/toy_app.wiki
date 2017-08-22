@@ -37,10 +37,10 @@
 
 ## Section 2.3.2 - Putting the _micro_ in microposts.
 1 - Try to create a micropost with the same long content used in a previous exercise (Section 2.3.1.1). How has the behavior changed?  
->  A:
+>  A: Can not create a micropost. An validation error was reported: "Content is too long (maximum is 140 characters)" As defined in '/app/models/micropost.rb'.
 
 2 - Use your browser’s HTML inspector to determine the CSS id of the error message produced by the previous exercise. 
->  A: 
+>  A: id="error_explanation".
 
 ## Section 2.3.4 - A user `has_many` microposts  
 1 - Edit the user show page to display the content of the user’s first micropost. Confirm by visiting /users/1 that it worked.  
