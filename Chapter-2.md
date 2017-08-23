@@ -49,7 +49,7 @@
 2 - Use your browser’s HTML inspector to determine the CSS id of the error message produced by the previous exercise. 
 >  A: id="error_explanation".
 
-## Section 2.3.4 - A user `has_many` microposts  
+## Section 2.3.3 - A user `has_many` microposts  
 1 - Edit the user show page to display the content of the user’s first micropost. Confirm by visiting /users/1 that it worked.  
 >  A:  It work's. The content of the first micropost is displayed.
 
@@ -58,6 +58,16 @@
 
 3 - Update Listing 2.17 by replacing FILL_IN with the appropriate code to validate the presence of name and email attributes in the User model.  
 >  A:
+    validates :name, presence: true  
+    validates :email, presence: true  
+    
+## Section 2.3.4 - Inheritance Hierarchies
+1 - By examining the contents of the Application controller file, find the line that causes ApplicationController to inherit from ActionController::Base. 
+>  A: `class ApplicationController < ActionController::Base`
+
+2 - Is there an analogous file containing a line where ApplicationRecord inherits from ActiveRecord::Base? Hint: It would probably be a file called something like application_record.rb in the app/models directory. 
+>  A: `class ApplicationRecord < ActiveRecord::Base`
+
 
 ## Section 2.3.5 - Deploying the toy app  
 1 - Create a few users on the production app.  
