@@ -14,13 +14,20 @@
 
 ## Section 2.2.2 - MVC in action
 1 - By referring to Figure 2.11, write out the analogous steps for visiting the URL /users/1/edit.  
->  A:
+> A: 1. The browser issues a request for the /users/1/edit URL.  
+     2. Rails routes /users/1/edit to the edit action in the Users controller.  
+     3. The edit action asks the User model to retrieve the user by id.  
+     4. The User model pull the user from the database.  
+     5. The User model returns the user to the controller.  
+     6. The controller captures the user in the @user variable, which is passed to the edit view.  
+     7. The view uses embedded Ruby to render the page as HTML.  
+     8. The controller passes the HTML back to the browser.  
 
 2 - Find the line in the scaffolding code that retrieves the user from the database in the previous exercise.  
->  A:
+>  A:  `@user = User.find(params[:id])`
 
 3 - What is the name of the view file for the user edit page?  
->  A:  
+>  A:  /toy_app/app/views/users/edit.html.erb
 
 ## Section 2.3.1 - A micropost microtour
 1 - Create a new micropost, then use your browser’s HTML inspector to determine the CSS id for the text “Micropost was successfully created.” What happens when you refresh your browser?  
@@ -44,10 +51,10 @@
 
 ## Section 2.3.4 - A user `has_many` microposts  
 1 - Edit the user show page to display the content of the user’s first micropost. Confirm by visiting /users/1 that it worked.  
->  A:  
+>  A:  It work's. The content of the first micropost is displayed.
 
 2 - The code in Listing 2.16 shows how to add a validation for the presence of micropost content in order to ensure that microposts can’t be blank. Verify that you get the behavior shown in Figure 2.16.   
->  A:
+>  A: A error message is displayed: 1 error prohibited this micropost from being saved: Content can't be blank
 
 3 - Update Listing 2.17 by replacing FILL_IN with the appropriate code to validate the presence of name and email attributes in the User model.  
 >  A:
